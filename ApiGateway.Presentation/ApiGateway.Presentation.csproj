@@ -11,4 +11,8 @@
     <PackageReference Include="Ocelot.Cache.CacheManager" Version="24.0.0" />
   </ItemGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\..\SharedResourceSolution\Resource.Share.Lib\Resource.Share.Lib.csproj" />
+  </ItemGroup>
+
 </Project>

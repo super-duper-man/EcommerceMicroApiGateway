@@ -115,6 +115,27 @@
       }
     },
     {
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer",
+        "AllowedScopes": []
+      },
+      "DownstreamHostAndPorts": [
+        {
+          "Host": "localhost",
+          "Port": 5002
+        }
+      ],
+      "DownstreamPathTemplate": "/api/Order/details/{id}",
+      "DownstreamScheme": "http",
+      "FileCacheOptions": {
+        "Header": "eCommerce-Caching-Control",
+        "Region": "default",
+        "TtlSeconds": 60
+      },
+      "UpstreamHttpMethod": [ "GET" ],
+      "UpstreamPathTemplate": "/api/Order/details/{id}"
+    },
+    {
       "DownstreamPathTemplate": "/api/Order/{everything}",
       "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
@@ -133,7 +154,8 @@
   ],
   "GlobalConfiguration": {
     "BaseUrl": "https://localhost:5003",
-    "RateLimitOptions": {      "QuotaExceededMessage":  "You are overwhelming with multiple requests."
+    "RateLimitOptions": {
+      "QuotaExceededMessage":  "You are overwhelming with multiple requests."
     }
   }
 }
