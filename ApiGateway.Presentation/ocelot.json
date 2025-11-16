@@ -115,25 +115,25 @@
       }
     },
     {
-      "AuthenticationOptions": {
-        "AuthenticationProviderKey": "Bearer",
-        "AllowedScopes": []
-      },
+      "DownstreamPathTemplate": "/api/Order/details/{id}",
+      "DownstreamScheme": "http",
       "DownstreamHostAndPorts": [
         {
           "Host": "localhost",
           "Port": 5002
         }
       ],
-      "DownstreamPathTemplate": "/api/Order/details/{id}",
-      "DownstreamScheme": "http",
       "FileCacheOptions": {
         "Header": "eCommerce-Caching-Control",
         "Region": "default",
         "TtlSeconds": 60
       },
+      "UpstreamPathTemplate": "/api/Order/details/{id}",
       "UpstreamHttpMethod": [ "GET" ],
-      "UpstreamPathTemplate": "/api/Order/details/{id}"
+      "AuthenticationOptions": {
+        "AuthenticationProviderKey": "Bearer",
+        "AllowedScopes": []
+      }
     },
     {
       "DownstreamPathTemplate": "/api/Order/{everything}",
